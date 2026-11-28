@@ -14,6 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/assets/styles.css" />
+<link rel="stylesheet" href="/assets/portrait.css" />
 </head>
 <body>
 
@@ -33,7 +34,7 @@
 
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="#home"><span class="dot"></span>MA</a>
+    <a class="brand" href="#home"><span class="brand-avatar" aria-hidden="true"></span><span class="dot"></span>MA</a>
     <nav class="nav-links" id="navlinks">
       <a href="#home">Prologue</a>
       <a href="#origin">Origin</a>
@@ -93,11 +94,17 @@
           <div class="quote">"learn by shipping, not by waiting to be ready."</div>
           <div class="ar">مطور ويب من دكرنس، المنصورة. ببني الموقع كامل — الواجهة، السيرفر، قاعدة البيانات، والنشر. وبحب أتعلم بالشغل الحقيقي مش بالكلام.</div>
         </div>
+        <div class="origin-side">
+          <div class="portrait-card reveal">
+            <div class="portrait-img" role="img" aria-label="Mostafa Adel"></div>
+            <div class="portrait-meta"><b>Mostafa Adel</b><span>Web Developer</span></div>
+          </div>
         <div class="stats reveal">
           <div class="stat"><b>10</b><span>Projects on GitHub</span></div>
           <div class="stat"><b>2</b><span>Products live in production</span></div>
           <div class="stat"><b>18</b><span>Years old, still shipping</span></div>
           <div class="stat"><b>1</b><span>Competition being built for 2027</span></div>
+        </div>
         </div>
       </div>
     </div>
@@ -371,4 +378,4 @@
 
 <script src="/assets/app.js" defer></script>
 </body>
-                                     </html>
+</html>
