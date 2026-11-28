@@ -33,3 +33,9 @@
 .portrait-meta b{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:15px;letter-spacing:.01em}
 .portrait-meta span{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
 @media (max-width:640px){.brand-avatar{width:26px;height:26px}}
+/* Balance the Origin column on desktop: shorter portrait, stats in two columns. */
+@media (min-width:981px){
+  .portrait-img{aspect-ratio:6/5}
+  .origin-side .stats{grid-template-columns:1fr 1fr}
+  .origin-side .stat b{font-size:30px}
+}
